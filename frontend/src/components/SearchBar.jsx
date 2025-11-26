@@ -1,0 +1,2 @@
+import { useState } from 'react';
+export default function SearchBar(){ const[zip,setZip]=useState(''); const go=()=>window.location.href=`/results?zip=${zip}`; return(<div className='flex gap-2'><input className='border p-2' placeholder='ZIP Code' value={zip} onChange={e=>setZip(e.target.value)}/><button onClick={go} className='bg-blue-600 text-white px-4 py-2'>Search</button></div>);} 

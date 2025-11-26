@@ -1,0 +1,1 @@
+import { useEffect } from 'react'; import L from 'leaflet'; export default function MapView({lat,lng}){ useEffect(()=>{ const map=L.map('map').setView([lat,lng],10); L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map); L.marker([lat,lng]).addTo(map); },[]); return <div id='map' style={{height:'300px'}}></div>; }

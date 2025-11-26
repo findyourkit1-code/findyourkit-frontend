@@ -1,0 +1,1 @@
+export default function TeamList({teams}){ return(<div>{teams.map(t=>(<a key={t._id} className='block p-4 border mb-2' href={`/team/${t._id}`}><strong>{t.name}</strong> – {t.sport} ({t.state})</a>))}</div>);} 

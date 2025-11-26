@@ -1,0 +1,1 @@
+import SearchBar from '../components/SearchBar'; export default function Home(){ return(<div className='p-10 text-center'><h1 className='text-4xl font-bold mb-6'>Find Your Jersey</h1><SearchBar/></div>);} 

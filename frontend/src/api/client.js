@@ -1,0 +1,1 @@
+export const api = { search:(zip)=>fetch(`http://localhost:4000/api/search?zip=${zip}`).then(r=>r.json()), team:(id)=>fetch(`http://localhost:4000/api/team/${id}`).then(r=>r.json()) };
